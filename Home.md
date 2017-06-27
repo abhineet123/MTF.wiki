@@ -1,8 +1,6 @@
 Welcome to the MTF wiki!
 
 Some of the things to be done:
-* Windows support - adapt GNU make/cmake build system for Visual Studio
-* Matlab front end
 * HTML/Javascript front end for web based demo
 * Augmented reality application
 * Add more feature types (SURF, HOG, BRISK, FAST, ...) to GridTrackerFeat
